@@ -1,0 +1,12 @@
+=== REQUIRED: MySQL Connector/J ===
+
+Download from: https://dev.mysql.com/downloads/connector/j/
+Select "Platform Independent" -> ZIP
+
+After downloading:
+1. Extract the ZIP
+2. Find the file named: mysql-connector-j-8.x.x.jar
+3. Copy it into THIS folder (lib/)
+4. Rename it to: mysql-connector.jar
+
+Then run: run.bat (Windows) or run.sh (Linux/Mac)
